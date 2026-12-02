@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NOVA - Calculator</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="#">
+        <span class="brand-mark">✳</span>
+        NOVA / CALCULATOR
+      </a>
+      <span class="topbar-note">● READY TO CALCULATE</span>
+    </header>
+
+    <section class="calculator-layout">
+      <div class="intro">
+        <p class="eyebrow">THE EVERYDAY ESSENTIAL</p>
+        <h1>Numbers,<br><span>made simple.</span></h1>
+        <p class="intro-copy">
+          A little clarity goes a long way.
+          Make your next calculation effortless.
+        </p>
+        <div class="keyboard-hint">
+          ⌨ Keyboard support
+        </div>
+      </div>
+
+      <div class="calculator-card">
+        <div class="calculator-heading">
+          <div>
+            <span class="mini-label">NOVA CALCULATOR</span>
+            <span class="mode-label">STANDARD MODE</span>
+          </div>
+          <span class="sparkle">✦</span>
+        </div>
+
+        <div class="display" aria-live="polite">
+          <div class="expression" id="expression">&nbsp;</div>
+          <div class="result" id="display">0</div>
+          <div class="display-status" id="status">Ready</div>
+        </div>
+
+        <div class="keypad" id="keypad">
+          <button class="key key-function" data-action="clear">AC</button>
+          <button class="key key-function" data-action="delete">⌫</button>
+          <button class="key key-function" data-action="percent">%</button>
+          <button class="key key-operator" data-operator="÷">÷</button>
+
+          <button class="key" data-number="7">7</button>
+          <button class="key" data-number="8">8</button>
+          <button class="key" data-number="9">9</button>
+          <button class="key key-operator" data-operator="×">×</button>
+
+          <button class="key" data-number="4">4</button>
+          <button class="key" data-number="5">5</button>
+          <button class="key" data-number="6">6</button>
+          <button class="key key-operator" data-operator="−">−</button>
+
+          <button class="key" data-number="1">1</button>
+          <button class="key" data-number="2">2</button>
+          <button class="key" data-number="3">3</button>
+          <button class="key key-operator" data-operator="+">+</button>
+
+          <button class="key key-function" data-action="sign">+/−</button>
+          <button class="key" data-number="0">0</button>
+          <button class="key" data-action="decimal">.</button>
+          <button class="key key-equals" data-action="equals">=</button>
+        </div>
+
+        <footer class="calculator-footer">
+          <span>DESIGNED FOR EVERYDAY MATH</span>
+          <span>SIMPLE BY DESIGN</span>
+        </footer>
+      </div>
+    </section>
+
+    <footer class="page-footer">
+      Thoughtful tools for a clearer day.
+      <span>© 2026 NOVA</span>
+    </footer>
+  </main>
+</body>
+</html>
